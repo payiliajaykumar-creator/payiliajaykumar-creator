@@ -48,3 +48,12 @@ real-world backend applications.
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+## 📊 GitHub Statistics
+
+![Ajay's GitHub Stats](https://github-readme-stats.vercel.app/api?username=payiliajaykumar-creator&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=payiliajaykumar-creator&layout=compact&theme=tokyonight)
+
+## 🔥 GitHub Streak
+
+![GitHub Streak](https://streak-stats.demolab.com?user=payiliajaykumar-creator&theme=tokyonight)
